@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/a3-webdev/static/css/main.fb0f0246.css",
+    "main.js": "/a3-webdev/static/js/main.e7009b24.js",
+    "index.html": "/a3-webdev/index.html",
+    "main.fb0f0246.css.map": "/a3-webdev/static/css/main.fb0f0246.css.map",
+    "main.e7009b24.js.map": "/a3-webdev/static/js/main.e7009b24.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fb0f0246.css",
+    "static/js/main.e7009b24.js"
+  ]
+}
